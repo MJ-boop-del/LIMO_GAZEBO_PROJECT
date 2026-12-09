@@ -20,7 +20,7 @@ class PurePursuitController(Node):
         # ==========================================
 
         self.lookahead_distance = 0.3
-        self.linear_speed = 0.1
+        self.linear_speed = 0.5
         self.max_angular_speed = 1.0
 
         # ==========================================

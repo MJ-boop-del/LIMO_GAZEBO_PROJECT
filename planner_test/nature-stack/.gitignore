@@ -1,0 +1,14 @@
+*~
+*.vs
+*.vscode
+*/*.vs
+*/*.vscode
+*/*/*.vs
+*/*/*.vscode
+
+cmake-build-debug
+.idea
+*__pycache__*
+*mavs_config.txt*
+CMakeLists.txt
+package.xml
